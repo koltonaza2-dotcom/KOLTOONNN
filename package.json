@@ -1,0 +1,24 @@
+{
+  "name": "koltoonnn",
+  "version": "1.0.0",
+  "description": "no",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/koltonaza2-dotcom/KOLTOONNN.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/koltonaza2-dotcom/KOLTOONNN/issues"
+  },
+  "homepage": "https://github.com/koltonaza2-dotcom/KOLTOONNN#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
